@@ -18,6 +18,7 @@ Before you begin, ensure you have the following installed:
 - **npm** (comes with Node.js) or **yarn**
 
 You can check your Node.js version by running:
+
 ```bash
 node --version
 ```
@@ -25,17 +26,20 @@ node --version
 ## Installation
 
 1. **Clone the repository**
+
    ```bash
    git clone <repository-url>
    cd dynamips-js
    ```
 
 2. **Install dependencies**
+
    ```bash
    npm install
    ```
 
    This will install all the required dependencies including:
+
    - React 19
    - Vite
    - Tailwind CSS
@@ -49,6 +53,7 @@ Once the dependencies are installed, you can use the following scripts:
 ### Development
 
 Start the development server with hot module replacement:
+
 ```bash
 npm run dev
 ```
@@ -58,6 +63,7 @@ The application will be available at `http://localhost:5173` (or the next availa
 ### Build
 
 Create a production build:
+
 ```bash
 npm run build
 ```
@@ -67,6 +73,7 @@ The optimized production files will be generated in the `dist` directory.
 ### Preview
 
 Preview the production build locally:
+
 ```bash
 npm run preview
 ```
@@ -74,6 +81,7 @@ npm run preview
 ### Linting
 
 Run ESLint to check for code quality issues:
+
 ```bash
 npm run lint
 ```
@@ -111,6 +119,7 @@ dynamips-js/
 ## Development
 
 The project uses Vite as the build tool, which provides:
+
 - ⚡ Lightning fast HMR (Hot Module Replacement)
 - 🎯 Optimized production builds
 - 🔧 Easy configuration
